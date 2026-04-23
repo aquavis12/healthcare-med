@@ -1,0 +1,41 @@
+CLINICAL REPORT - Test Patient
+
+Patient: Arjun Sharma
+MRN: MRN-001
+Date: 2026-04-03
+
+CHIEF COMPLAINT:
+Patient presents with hypertension and diabetes management.
+
+CURRENT MEDICATIONS:
+- Metformin 500mg twice daily
+- Lisinopril 10mg once daily
+- Atorvastatin 20mg at bedtime
+
+VITAL SIGNS:
+- BP: 145/92 mmHg
+- HR: 78 bpm
+- Temp: 98.6°F
+- Weight: 185 lbs
+
+LAB RESULTS:
+- HbA1c: 7.2%
+- Fasting Glucose: 142 mg/dL
+- Total Cholesterol: 198 mg/dL
+- LDL: 118 mg/dL
+- HDL: 45 mg/dL
+
+ASSESSMENT:
+1. Type 2 Diabetes Mellitus - suboptimal control
+2. Essential Hypertension - elevated readings
+3. Dyslipidemia - on statin therapy
+
+PLAN:
+1. Increase Metformin to 1000mg twice daily
+2. Continue current antihypertensive
+3. Dietary counseling - low sodium, low sugar diet
+4. Follow-up in 3 months with repeat labs
+5. Home blood pressure monitoring
+
+Dr. Sarah Johnson, MD
+Internal Medicine

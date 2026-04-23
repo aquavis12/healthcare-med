@@ -1,0 +1,9 @@
+# terraform.tfvars — copy this to terraform.tfvars and edit as needed
+# Do NOT commit this file if it contains secrets
+
+aws_region   = "us-east-1"
+project      = "healthcare"
+environment  = "dev"
+
+# Bedrock model — must be enabled in your account under Bedrock > Model Access
+bedrock_model_id = "anthropic.claude-3-sonnet-20240229-v1:0"
